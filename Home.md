@@ -12,6 +12,7 @@ Use this tool in three steps:
 
 3. Right-Click with your mouse on left panel to compare BizTalk servers applications and ports, to copy a port on destination system or to search specific objects on destination server.
 
+
 **System Requirements**
 
 Microsoft BizTalk Server 2010
